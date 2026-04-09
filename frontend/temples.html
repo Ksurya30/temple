@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Temples | Sri Nidanampati Sri Lakshmi Ammavaru</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Sri Nidanampati</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="darshan.html">Darshan</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="donation.html">Donation</a></li>
+        </ul>
+    </nav>
+
+    <header style="padding: 12rem 10% 4rem; text-align: center; background: linear-gradient(to bottom, rgba(128,0,0,0.1), transparent);">
+        <h1 style="font-size: 3.5rem;">Our Sacred Temples</h1>
+        <p style="max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.7);">A directory of spiritual landmarks under the Sri Nidanampati Sri Lakshmi Ammavaru Temple Trust.</p>
+    </header>
+
+    <section class="container" style="padding-top: 2rem;">
+        <div id="temple-list" class="grid">
+            <!-- Temples will be loaded here via JS -->
+            <div class="card">
+                <h3>Loading Sacred Sites...</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Sri Nidanampati</div>
+        <p class="footer-copy">&copy; 2026 Sri Nidanampati Sri Lakshmi Ammavaru Temple Trust. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadTemples);
+    </script>
+</body>
+</html>

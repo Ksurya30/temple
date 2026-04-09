@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Donation | Sri Nidanampati Sri Lakshmi Ammavaru</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Sri Nidanampati</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="darshan.html">Darshan</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="donation.html">Donation</a></li>
+        </ul>
+    </nav>
+
+    <section class="container" style="padding-top: 12rem;">
+        <h1 style="text-align: center; font-size: 3.5rem; margin-bottom: 1rem;">Support Our Temple</h1>
+        <p style="text-align: center; color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 4rem;">Your divine contribution helps us maintain these sacred grounds and support our charitable missions.</p>
+
+        <div class="form-container">
+            <form id="donation-form" style="background: transparent; border: none; padding: 0; box-shadow: none;">
+                <div class="form-group">
+                    <label for="donor_name">Donor Name</label>
+                    <input type="text" id="donor_name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="amount">Donation Amount (₹)</label>
+                    <input type="number" id="amount" required placeholder="Enter amount">
+                </div>
+                <p style="font-size: 0.85rem; color: rgba(255,255,255,0.5); margin-bottom: 2rem;">Digital receipts will be issued for all contributions. Each contribution is a step towards preserving our sacred heritage.</p>
+                <button type="submit" class="btn" style="width: 100%;">Donate with Devotion</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Sri Nidanampati</div>
+        <p class="footer-copy">&copy; 2026 Sri Nidanampati Sri Lakshmi Ammavaru Temple Trust. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('donation-form').addEventListener('submit', handleDonation);
+    </script>
+</body>
+</html>

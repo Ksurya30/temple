@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pooja Booking | Sri Nidanampati Sri Lakshmi Ammavaru</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Sri Nidanampati</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="temples.html">Temples</a></li>
+            <li><a href="darshan.html">Darshan</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="donation.html">Donation</a></li>
+        </ul>
+    </nav>
+
+    <section class="container" style="padding-top: 12rem;">
+        <h1 style="text-align: center; font-size: 3.5rem; margin-bottom: 1rem;">Book a Pooja</h1>
+        <p style="text-align: center; color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 4rem;">Secure your spiritual journey today. Select your preferred seva and date below.</p>
+
+        <div class="form-container">
+            <form id="booking-form" style="background: transparent; border: none; padding: 0; box-shadow: none;">
+                <div class="form-group">
+                    <label for="name">Devotee Name</label>
+                    <input type="text" id="name" required placeholder="Enter full name">
+                </div>
+                <div class="form-group">
+                    <label for="date">Seva Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="pooja_type">Select Pooja Type</label>
+                    <select id="pooja_type" required>
+                        <option value="" disabled selected>Choose a pooja...</option>
+                        <option value="Suprabatha Seva">Suprabatha Seva</option>
+                        <option value="Archana">Archana</option>
+                        <option value="Abhishekam">Abhishekam</option>
+                        <option value="Kalyanotsavam">Kalyanotsavam</option>
+                        <option value="Anna Prasadam">Anna Prasadam</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Sri Nidanampati</div>
+        <p class="footer-copy">&copy; 2026 Sri Nidanampati Sri Lakshmi Ammavaru Temple Trust. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('booking-form').addEventListener('submit', handleBooking);
+    </script>
+</body>
+</html>

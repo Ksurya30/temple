@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  mysql-container:
+    image: mysql:8.0
+    container_name: mysql-container
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: templedb
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  backend:
+    build: 
+      context: ./backend
+    image: temple-backend-image
+    container_name: temple-backend
+    restart: always
+    environment:
+      DB_HOST: mysql-container
+      DB_USER: root
+      DB_PASSWORD: root123
+      DB_NAME: templedb
+      PORT: 5000
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mysql-container
+
+  frontend:
+    image: nginx:alpine
+    container_name: temple-frontend
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html
+    depends_on:
+      - backend
+
+volumes:
+  db_data:
